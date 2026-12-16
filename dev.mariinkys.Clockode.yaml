@@ -1,6 +1,4 @@
 app-id: dev.mariinkys.Clockode
-# Note: No additional GStreamer plugins needed - app uses pipewiresrc which is
-# included in org.freedesktop.Platform via PipeWire's gst-plugin-pipewire
 runtime: org.freedesktop.Platform
 runtime-version: "26.08"
 sdk: org.freedesktop.Sdk
@@ -31,6 +29,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/mariinkys/clockode.git
-        tag: 0.4.0
-        commit: 3e08cbe409bddd312040fcf9dbc0cc9dbd0f79e8
+        tag: 0.4.1
+        commit: 7b53baffa189e0e091b8963e12c76d857bb051d2
       - cargo-sources.json
